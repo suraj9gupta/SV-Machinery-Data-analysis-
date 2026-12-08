@@ -1,0 +1,101 @@
+Customer_ID,Customer_Name,Customer_Type,City,Province
+C001,Himalayan Foods Pvt Ltd 1,Small Business,Kathmandu,Bagmati
+C002,Everest Packaging 2,Industry,Birgunj,Madhesh
+C003,Kathmandu Foods 3,Factory,Kathmandu,Bagmati
+C004,Himalayan Foods Pvt Ltd 4,Factory,Chitwan,Bagmati
+C005,Everest Packaging 5,Industry,Kathmandu,Bagmati
+C006,Nepal Paper Products 6,Industry,Biratnagar,Koshi
+C007,Everest Packaging 7,Government,Chitwan,Bagmati
+C008,Janakpur Manufacturing 8,Factory,Butwal,Lumbini
+C009,Pokhara Industries 9,Government,Pokhara,Gandaki
+C010,ABC Water Solutions 10,Industry,Dharan,Koshi
+C011,Janakpur Manufacturing 11,Small Business,Birgunj,Madhesh
+C012,Nepal Beverage Industries 12,Government,Kathmandu,Bagmati
+C013,Birat Manufacturing 13,Small Business,Kathmandu,Bagmati
+C014,Janakpur Manufacturing 14,Factory,Butwal,Lumbini
+C015,Nepal Paper Products 15,Factory,Janakpur,Madhesh
+C016,Nepal Beverage Industries 16,Small Business,Chitwan,Bagmati
+C017,Eastern Textile Mills 17,Industry,Dharan,Koshi
+C018,Himalayan Foods Pvt Ltd 18,Industry,Kathmandu,Bagmati
+C019,Nepal Beverage Industries 19,Industry,Butwal,Lumbini
+C020,Koshi Chemical Industries 20,Small Business,Kathmandu,Bagmati
+C021,Kathmandu Foods 21,Small Business,Janakpur,Madhesh
+C022,Birat Manufacturing 22,Small Business,Pokhara,Gandaki
+C023,Kathmandu Foods 23,Small Business,Birgunj,Madhesh
+C024,Eastern Textile Mills 24,Industry,Kathmandu,Bagmati
+C025,Sunrise Pharma 25,Government,Birgunj,Madhesh
+C026,ABC Water Solutions 26,Industry,Chitwan,Bagmati
+C027,Birgunj Steel 27,Factory,Dharan,Koshi
+C028,Birgunj Steel 28,Factory,Birgunj,Madhesh
+C029,Koshi Chemical Industries 29,Small Business,Dharan,Koshi
+C030,Everest Packaging 30,Small Business,Kathmandu,Bagmati
+C031,Kathmandu Foods 31,Government,Birgunj,Madhesh
+C032,Lalitpur Chemicals 32,Government,Chitwan,Bagmati
+C033,ABC Water Solutions 33,Industry,Pokhara,Gandaki
+C034,Pokhara Industries 34,Small Business,Birgunj,Madhesh
+C035,Lalitpur Chemicals 35,Government,Chitwan,Bagmati
+C036,Everest Packaging 36,Industry,Dharan,Koshi
+C037,Nepal Beverage Industries 37,Factory,Janakpur,Madhesh
+C038,Sunrise Pharma 38,Industry,Kathmandu,Bagmati
+C039,Eastern Textile Mills 39,Factory,Chitwan,Bagmati
+C040,Koshi Chemical Industries 40,Government,Chitwan,Bagmati
+C041,Nepal Paper Products 41,Factory,Butwal,Lumbini
+C042,Kathmandu Foods 42,Small Business,Kathmandu,Bagmati
+C043,Nepal Beverage Industries 43,Small Business,Dharan,Koshi
+C044,Sunrise Pharma 44,Government,Chitwan,Bagmati
+C045,Pokhara Industries 45,Small Business,Biratnagar,Koshi
+C046,Nepal Paper Products 46,Factory,Pokhara,Gandaki
+C047,Birgunj Steel 47,Industry,Butwal,Lumbini
+C048,Birat Manufacturing 48,Industry,Pokhara,Gandaki
+C049,Eastern Textile Mills 49,Small Business,Biratnagar,Koshi
+C050,Himalayan Foods Pvt Ltd 50,Factory,Janakpur,Madhesh
+C051,Lalitpur Chemicals 51,Small Business,Dharan,Koshi
+C052,Himalayan Foods Pvt Ltd 52,Industry,Birgunj,Madhesh
+C053,Nepal Beverage Industries 53,Government,Kathmandu,Bagmati
+C054,Janakpur Manufacturing 54,Industry,Kathmandu,Bagmati
+C055,Kathmandu Foods 55,Government,Pokhara,Gandaki
+C056,ABC Water Solutions 56,Government,Pokhara,Gandaki
+C057,Lalitpur Chemicals 57,Industry,Birgunj,Madhesh
+C058,Koshi Chemical Industries 58,Small Business,Butwal,Lumbini
+C059,Lalitpur Chemicals 59,Government,Janakpur,Madhesh
+C060,Everest Packaging 60,Industry,Kathmandu,Bagmati
+C061,Birat Manufacturing 61,Factory,Kathmandu,Bagmati
+C062,Eastern Textile Mills 62,Industry,Birgunj,Madhesh
+C063,Nepal Beverage Industries 63,Factory,Biratnagar,Koshi
+C064,Nepal Beverage Industries 64,Factory,Birgunj,Madhesh
+C065,Nepal Beverage Industries 65,Industry,Dharan,Koshi
+C066,Kathmandu Foods 66,Government,Butwal,Lumbini
+C067,Nepal Paper Products 67,Industry,Birgunj,Madhesh
+C068,Everest Packaging 68,Government,Janakpur,Madhesh
+C069,Everest Packaging 69,Factory,Chitwan,Bagmati
+C070,Kathmandu Foods 70,Government,Kathmandu,Bagmati
+C071,Koshi Chemical Industries 71,Government,Dharan,Koshi
+C072,Birgunj Steel 72,Factory,Janakpur,Madhesh
+C073,Himalayan Foods Pvt Ltd 73,Government,Kathmandu,Bagmati
+C074,Janakpur Manufacturing 74,Factory,Dharan,Koshi
+C075,Everest Packaging 75,Industry,Birgunj,Madhesh
+C076,Sunrise Pharma 76,Government,Janakpur,Madhesh
+C077,ABC Water Solutions 77,Government,Pokhara,Gandaki
+C078,Birgunj Steel 78,Factory,Birgunj,Madhesh
+C079,Janakpur Manufacturing 79,Factory,Janakpur,Madhesh
+C080,Kathmandu Foods 80,Factory,Biratnagar,Koshi
+C081,Lalitpur Chemicals 81,Industry,Kathmandu,Bagmati
+C082,Koshi Chemical Industries 82,Government,Pokhara,Gandaki
+C083,Everest Packaging 83,Government,Janakpur,Madhesh
+C084,Sunrise Pharma 84,Government,Biratnagar,Koshi
+C085,Koshi Chemical Industries 85,Small Business,Biratnagar,Koshi
+C086,ABC Water Solutions 86,Government,Janakpur,Madhesh
+C087,Sunrise Pharma 87,Industry,Janakpur,Madhesh
+C088,Everest Packaging 88,Factory,Butwal,Lumbini
+C089,Pokhara Industries 89,Small Business,Biratnagar,Koshi
+C090,Himalayan Foods Pvt Ltd 90,Government,Biratnagar,Koshi
+C091,Himalayan Foods Pvt Ltd 91,Factory,Pokhara,Gandaki
+C092,Nepal Beverage Industries 92,Factory,Pokhara,Gandaki
+C093,Koshi Chemical Industries 93,Factory,Birgunj,Madhesh
+C094,Eastern Textile Mills 94,Factory,Birgunj,Madhesh
+C095,Koshi Chemical Industries 95,Small Business,Kathmandu,Bagmati
+C096,Everest Packaging 96,Small Business,Butwal,Lumbini
+C097,ABC Water Solutions 97,Government,Birgunj,Madhesh
+C098,Kathmandu Foods 98,Small Business,Pokhara,Gandaki
+C099,Birat Manufacturing 99,Factory,Janakpur,Madhesh
+C100,Himalayan Dairy 100,Factory,Biratnagar,Koshi
